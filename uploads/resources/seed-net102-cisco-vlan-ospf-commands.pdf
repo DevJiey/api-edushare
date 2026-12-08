@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3861 >>
+stream
+0.059 0.169 0.357 rg
+0 686 612 106 re f
+0.961 0.620 0.043 rg
+0 682 612 4 re f
+0.490 0.827 0.988 rg
+BT /F2 9 Tf 48 764 Td (EDUSHARE  |  BESTLINK COLLEGE OF THE PHILIPPINES  -  BSIT LEARNING REPOSITORY) Tj ET
+1 1 1 rg
+BT /F2 16 Tf 48 740 Td (Cisco IOS VLAN, Trunking & OSPF Configuration Lab) Tj ET
+BT /F2 16 Tf 48 720 Td (Guide) Tj ET
+0.945 0.961 0.976 rg
+48 648 516 28 re f
+0.82 0.87 0.91 RG 0.6 w
+48 648 516 28 re S
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 58 658 Td (NET102: Networking 2 \(Routing & Switching\)  |  Year 2, Sem 2  |  LAB GUIDE) Tj ET
+0.39 0.45 0.54 rg
+BT /F1 8.5 Tf 48 632 Td (Prepared by: Juan Dela Cruz  |  Endorsed: Verified by Instructor \(Prof. Maria Santos\)) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 610 Td (1. Overview & Study Scope) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 604 m 564 604 l S
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 589 Td (Command-line lab reference for NET102 Routing & Switching practicals in Cisco Packet Tracer.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 566.5 Td (2. VLAN & Trunking Essentials) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 560.5 m 564 560.5 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 545.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 545.5 Td (VLANs segment a physical switch into isolated broadcast domains \(e.g., VLAN 10) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 531 Td (Students, VLAN 20 Faculty\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 514.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 514.5 Td (Access Ports connect to end devices \(PCs\) and carry one VLAN. Trunk Ports) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 500 Td (\(802.1Q\) connect switches/routers and carry multiple tagged VLANs.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 483.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 483.5 Td (Always save running config to NVRAM using copy running-config startup-config \(or) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 469 Td (wr\).) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 446.5 Td (3. Worked Example / Practical Reference) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 440.5 m 564 440.5 l S
+0.118 0.161 0.231 rg
+48 405.5 516 20 re f
+0.90 0.96 0.98 rg
+BT /F2 9 Tf 58 412.5 Td (Cisco IOS CLI: Create VLAN, Assign Access/Trunk & Single-Area OSPF) Tj ET
+0.955 0.968 0.980 rg
+48 263.5 516 142 re f
+0.82 0.87 0.91 RG 0.6 w
+48 263.5 516 162 re S
+0.09 0.14 0.22 rg
+BT /F3 8.8 Tf 58 391.5 Td (Switch\(config\)# vlan 10) Tj ET
+BT /F3 8.8 Tf 58 378.5 Td (Switch\(config-vlan\)# name BSIT_STUDENTS) Tj ET
+BT /F3 8.8 Tf 58 365.5 Td (Switch\(config\)# interface fa0/1) Tj ET
+BT /F3 8.8 Tf 58 352.5 Td (Switch\(config-if\)# switchport mode access) Tj ET
+BT /F3 8.8 Tf 58 339.5 Td (Switch\(config-if\)# switchport access vlan 10) Tj ET
+BT /F3 8.8 Tf 58 326.5 Td (Switch\(config\)# interface gig0/1) Tj ET
+BT /F3 8.8 Tf 58 313.5 Td (Switch\(config-if\)# switchport mode trunk) Tj ET
+BT /F3 8.8 Tf 58 300.5 Td () Tj ET
+BT /F3 8.8 Tf 58 287.5 Td (Router\(config\)# router ospf 1) Tj ET
+BT /F3 8.8 Tf 58 274.5 Td (Router\(config-router\)# network 192.168.10.0 0.0.0.255 area 0) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 247.5 Td (4. Quick Self-Check Practice & Answer Key) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 241.5 m 564 241.5 l S
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 226.5 Td (Q1. Which command displays all configured VLANs and their assigned switch ports?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 212 Td (Answer: show vlan brief) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 193.5 Td (Q2. What wildcard mask corresponds to a /24 \(255.255.255.0\) network in OSPF?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 179 Td (Answer: 0.0.0.255) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4387
+%%EOF

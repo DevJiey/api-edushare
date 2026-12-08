@@ -1,0 +1,179 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4723 >>
+stream
+0.059 0.169 0.357 rg
+0 686 612 106 re f
+0.961 0.620 0.043 rg
+0 682 612 4 re f
+0.490 0.827 0.988 rg
+BT /F2 9 Tf 48 764 Td (EDUSHARE  |  BESTLINK COLLEGE OF THE PHILIPPINES  -  BSIT LEARNING REPOSITORY) Tj ET
+1 1 1 rg
+BT /F2 16 Tf 48 740 Td (Java OOP Four Pillars & Inheritance Lab Guide) Tj ET
+0.945 0.961 0.976 rg
+48 648 516 28 re f
+0.82 0.87 0.91 RG 0.6 w
+48 648 516 28 re S
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 58 658 Td (CC103: Computer Programming 2 \(Java / OOP\)  |  Year 1, Sem 2  |  LAB GUIDE) Tj ET
+0.39 0.45 0.54 rg
+BT /F1 8.5 Tf 48 632 Td (Prepared by: Juan Dela Cruz  |  Endorsed: Verified by Instructor \(Prof. Maria Santos\)) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 610 Td (1. Overview & Study Scope) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 604 m 564 604 l S
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 589 Td (Hands-on OOP lab guide demonstrating how to design clean Java classes using the four pillars of) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 574.5 Td (Object-Oriented Programming.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 552 Td (2. The Four Pillars of OOP in Java) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 546 m 564 546 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 531 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 531 Td (Encapsulation: Declare fields as private and control access through public) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 516.5 Td (getters/setters with validation rules.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 500 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 500 Td (Inheritance: Reuse fields and methods from a parent class using extends; call) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 485.5 Td (parent constructors with super\(...\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 469 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 469 Td (Polymorphism: Same method signature behaves differently across subclasses via) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 454.5 Td (method overriding \(@Override\) and dynamic dispatch.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 438 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 438 Td (Abstraction: Hide implementation details behind abstract classes or interfaces) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 423.5 Td (\(implements\) so callers depend only on contracts.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 401 Td (3. Java Exam Reminders) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 395 m 564 395 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 380 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 380 Td (Java supports single class inheritance \(extends one class\) but multiple) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 365.5 Td (interface implementation \(implements A, B\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 349 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 349 Td (Always use .equals\(\) instead of == when comparing String contents in Java.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 326.5 Td (4. Worked Example / Practical Reference) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 320.5 m 564 320.5 l S
+0.118 0.161 0.231 rg
+48 285.5 516 20 re f
+0.90 0.96 0.98 rg
+BT /F2 9 Tf 58 292.5 Td (Java Example: Inheritance & Runtime Polymorphism) Tj ET
+0.955 0.968 0.980 rg
+48 130.5 516 155 re f
+0.82 0.87 0.91 RG 0.6 w
+48 130.5 516 175 re S
+0.09 0.14 0.22 rg
+BT /F3 8.8 Tf 58 271.5 Td (abstract class BCPMember {) Tj ET
+BT /F3 8.8 Tf 58 258.5 Td (    private String fullName;) Tj ET
+BT /F3 8.8 Tf 58 245.5 Td (    public BCPMember\(String fullName\) { this.fullName = fullName; }) Tj ET
+BT /F3 8.8 Tf 58 232.5 Td (    public String getFullName\(\) { return fullName; }) Tj ET
+BT /F3 8.8 Tf 58 219.5 Td (    public abstract String getRoleLabel\(\);) Tj ET
+BT /F3 8.8 Tf 58 206.5 Td (}) Tj ET
+BT /F3 8.8 Tf 58 193.5 Td (class BSITStudent extends BCPMember {) Tj ET
+BT /F3 8.8 Tf 58 180.5 Td (    public BSITStudent\(String name\) { super\(name\); }) Tj ET
+BT /F3 8.8 Tf 58 167.5 Td (    @Override) Tj ET
+BT /F3 8.8 Tf 58 154.5 Td (    public String getRoleLabel\(\) { return "Verified BSIT Student"; }) Tj ET
+BT /F3 8.8 Tf 58 141.5 Td (}) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 114.5 Td (5. Quick Self-Check Practice & Answer Key) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 108.5 m 564 108.5 l S
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 93.5 Td (Q1. Why should class fields be marked private?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 79 Td (Answer: To enforce encapsulation and prevent invalid direct mutations from outside the class.) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 979 >>
+stream
+0.059 0.169 0.357 rg
+0 756 612 36 re f
+0.961 0.620 0.043 rg
+0 753 612 3 re f
+1 1 1 rg
+BT /F2 9.5 Tf 48 770 Td (CC103 - Java OOP Four Pillars & Inheritance Lab Guide) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 730 Td (Q2. What is the difference between method overloading and overriding?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 715.5 Td (Answer: Overloading uses the same name with different parameters in one class; overriding redefines) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 701 Td (a parent method in a subclass.) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 682.5 Td (Q3. Can you instantiate an abstract class directly with new?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 668 Td (Answer: No; you must extend it in a concrete subclass first.) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005255 00000 n 
+0000005401 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6431
+%%EOF

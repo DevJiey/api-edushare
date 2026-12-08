@@ -1,0 +1,121 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3399 >>
+stream
+0.059 0.169 0.357 rg
+0 686 612 106 re f
+0.961 0.620 0.043 rg
+0 682 612 4 re f
+0.490 0.827 0.988 rg
+BT /F2 9 Tf 48 764 Td (EDUSHARE  |  BESTLINK COLLEGE OF THE PHILIPPINES  -  BSIT LEARNING REPOSITORY) Tj ET
+1 1 1 rg
+BT /F2 16 Tf 48 740 Td (Linux Server Administration & chmod/systemd Quick) Tj ET
+BT /F2 16 Tf 48 720 Td (Notes) Tj ET
+0.945 0.961 0.976 rg
+48 648 516 28 re f
+0.82 0.87 0.91 RG 0.6 w
+48 648 516 28 re S
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 58 658 Td (SA101: System Administration and Maintenance  |  Year 4, Sem 1  |  CHEATSHEET) Tj ET
+0.39 0.45 0.54 rg
+BT /F1 8.5 Tf 48 632 Td (Prepared by: Juan Dela Cruz  |  Peer-Reviewed BSIT Study Material) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 610 Td (1. Overview & Study Scope) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 604 m 564 604 l S
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 589 Td (Quick Linux server administration cheatsheet for SA101 covering permissions, systemd services,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 574.5 Td (and basic firewall hardening.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 552 Td (2. Permissions & Service Management) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 546 m 564 546 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 531 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 531 Td (Octal Permissions: Read=4, Write=2, Execute=1. Common modes: 755 \(scripts/dirs\),) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 516.5 Td (644 \(config/web files\), 600 \(private SSH keys\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 500 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 500 Td (Use systemctl status/restart/enable to manage background daemons like postgresql) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 485.5 Td (and nginx.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 469 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 469 Td (Enable UFW firewall and allow only required ports \(22 SSH, 80 HTTP, 443 HTTPS\).) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 446.5 Td (3. Worked Example / Practical Reference) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 440.5 m 564 440.5 l S
+0.118 0.161 0.231 rg
+48 405.5 516 20 re f
+0.90 0.96 0.98 rg
+BT /F2 9 Tf 58 412.5 Td (Common Linux Deployment & Firewall Commands) Tj ET
+0.955 0.968 0.980 rg
+48 341.5 516 64 re f
+0.82 0.87 0.91 RG 0.6 w
+48 341.5 516 84 re S
+0.09 0.14 0.22 rg
+BT /F3 8.8 Tf 58 391.5 Td (sudo systemctl status postgresql) Tj ET
+BT /F3 8.8 Tf 58 378.5 Td (sudo ufw allow 22/tcp && sudo ufw allow 80/tcp && sudo ufw allow 443/tcp) Tj ET
+BT /F3 8.8 Tf 58 365.5 Td (sudo ufw enable && sudo ufw status) Tj ET
+BT /F3 8.8 Tf 58 352.5 Td (chmod 600 ~/.ssh/id_ed25519) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 325.5 Td (4. Quick Self-Check Practice & Answer Key) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 319.5 m 564 319.5 l S
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 304.5 Td (Q1. What permission mode gives Owner rwx and Group/Others r-x?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 290 Td (Answer: chmod 755) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 271.5 Td (Q2. Which command checks if the PostgreSQL service is running on Ubuntu?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 257 Td (Answer: sudo systemctl status postgresql) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3925
+%%EOF

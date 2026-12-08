@@ -1,0 +1,186 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4632 >>
+stream
+0.059 0.169 0.357 rg
+0 686 612 106 re f
+0.961 0.620 0.043 rg
+0 682 612 4 re f
+0.490 0.827 0.988 rg
+BT /F2 9 Tf 48 764 Td (EDUSHARE  |  BESTLINK COLLEGE OF THE PHILIPPINES  -  BSIT LEARNING REPOSITORY) Tj ET
+1 1 1 rg
+BT /F2 16 Tf 48 740 Td (C/C++ Control Structures, Loops & Arrays Cheatsheet) Tj ET
+0.945 0.961 0.976 rg
+48 648 516 28 re f
+0.82 0.87 0.91 RG 0.6 w
+48 648 516 28 re S
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 58 658 Td (CC102: Computer Programming 1 \(C / C++\)  |  Year 1, Sem 1  |  CHEATSHEET) Tj ET
+0.39 0.45 0.54 rg
+BT /F1 8.5 Tf 48 632 Td (Prepared by: Prof. Maria Santos \(BSIT Faculty\)  |  Endorsed: Verified by Instructor \(Prof. Maria Santos\)) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 610 Td (1. Overview & Study Scope) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 604 m 564 604 l S
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 589 Td (Quick syntax and debugging reference for CC102 Computer Programming 1 lab exercises and hands-on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 574.5 Td (coding exams in C++.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 552 Td (2. Choosing the Right Loop & Branch) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 546 m 564 546 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 531 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 531 Td (Use if-else-if chains for range checks \(e.g., grade >= 75\). Use switch-case for) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 516.5 Td (exact integer or char menu choices \(never forget break;\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 500 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 500 Td (for loop: Best when the iteration count is known \(e.g., looping 0 to n-1 over an) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 485.5 Td (array\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 469 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 469 Td (while loop: Pre-test loop   checks condition BEFORE entering body. May execute 0) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 454.5 Td (times.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 438 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 438 Td (do-while loop: Post-test loop   always runs at least once \(ideal for menu) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 423.5 Td (validation prompts\).) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 401 Td (3. Arrays & Common Lab Debugging Fixes) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 395 m 564 395 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 380 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 380 Td (Arrays are zero-indexed: int scores[5] has valid indices 0, 1, 2, 3, 4.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 365.5 Td (Accessing scores[5] causes undefined behavior.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 349 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 349 Td (Watch out for = \(assignment\) vs == \(comparison\) inside if\(\) conditions.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 332.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 332.5 Td (Always initialize accumulators \(int sum = 0;\) before adding values inside a loop) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 318 Td (to avoid garbage memory values.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 295.5 Td (4. Worked Example / Practical Reference) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 289.5 m 564 289.5 l S
+0.118 0.161 0.231 rg
+48 254.5 516 20 re f
+0.90 0.96 0.98 rg
+BT /F2 9 Tf 58 261.5 Td (C++ Example: Compute Average & Highest Score from an Array) Tj ET
+0.955 0.968 0.980 rg
+48 73.5 516 181 re f
+0.82 0.87 0.91 RG 0.6 w
+48 73.5 516 201 re S
+0.09 0.14 0.22 rg
+BT /F3 8.8 Tf 58 240.5 Td (#include <iostream>) Tj ET
+BT /F3 8.8 Tf 58 227.5 Td (using namespace std;) Tj ET
+BT /F3 8.8 Tf 58 214.5 Td (int main\(\) {) Tj ET
+BT /F3 8.8 Tf 58 201.5 Td (    int scores[5] = {88, 92, 79, 95, 84};) Tj ET
+BT /F3 8.8 Tf 58 188.5 Td (    int sum = 0, highest = scores[0];) Tj ET
+BT /F3 8.8 Tf 58 175.5 Td (    for \(int i = 0; i < 5; i++\) {) Tj ET
+BT /F3 8.8 Tf 58 162.5 Td (        sum += scores[i];) Tj ET
+BT /F3 8.8 Tf 58 149.5 Td (        if \(scores[i] > highest\) highest = scores[i];) Tj ET
+BT /F3 8.8 Tf 58 136.5 Td (    }) Tj ET
+BT /F3 8.8 Tf 58 123.5 Td (    double avg = static_cast<double>\(sum\) / 5;) Tj ET
+BT /F3 8.8 Tf 58 110.5 Td (    cout << "Average: " << avg << " | Highest: " << highest << endl;) Tj ET
+BT /F3 8.8 Tf 58 97.5 Td (    return 0;) Tj ET
+BT /F3 8.8 Tf 58 84.5 Td (}) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1247 >>
+stream
+0.059 0.169 0.357 rg
+0 756 612 36 re f
+0.961 0.620 0.043 rg
+0 753 612 3 re f
+1 1 1 rg
+BT /F2 9.5 Tf 48 770 Td (CC102 - C/C++ Control Structures, Loops & Arrays Cheatsheet) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 730 Td (5. Quick Self-Check Practice & Answer Key) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 724 m 564 724 l S
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 709 Td (Q1. What happens if you omit break; inside a switch case?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 694.5 Td (Answer: Fall-through occurs: execution continues into the next case block.) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 676 Td (Q2. Why do we use static_cast<double>\(sum\) / 5 instead of sum / 5?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 661.5 Td (Answer: Integer division truncates decimals \(e.g., 438 / 5 = 87 instead of 87.6\).) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 643 Td (Q3. What is the last valid index of double prices[10]?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 628.5 Td (Answer: Index 9 \(indices run from 0 to 9\).) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005164 00000 n 
+0000005310 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6609
+%%EOF

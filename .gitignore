@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/proofs/*
+uploads/resources/*
+!uploads/proofs/.gitkeep
+!uploads/resources/.gitkeep
+!uploads/resources/seed-*.pdf

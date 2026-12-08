@@ -1,0 +1,149 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4956 >>
+stream
+0.059 0.169 0.357 rg
+0 686 612 106 re f
+0.961 0.620 0.043 rg
+0 682 612 4 re f
+0.490 0.827 0.988 rg
+BT /F2 9 Tf 48 764 Td (EDUSHARE  |  BESTLINK COLLEGE OF THE PHILIPPINES  -  BSIT LEARNING REPOSITORY) Tj ET
+1 1 1 rg
+BT /F2 16 Tf 48 740 Td (IPv4 CIDR & VLSM Subnetting Step-by-Step Reviewer) Tj ET
+0.945 0.961 0.976 rg
+48 648 516 28 re f
+0.82 0.87 0.91 RG 0.6 w
+48 648 516 28 re S
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 58 658 Td (NET101: Networking 1 \(Fundamentals\)  |  Year 1, Sem 2  |  REVIEWER) Tj ET
+0.39 0.45 0.54 rg
+BT /F1 8.5 Tf 48 632 Td (Prepared by: Prof. Maria Santos \(BSIT Faculty\)  |  Endorsed: Verified by Instructor \(Prof. Maria Santos\)) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 610 Td (1. Overview & Study Scope) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 604 m 564 604 l S
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 589 Td (Master IPv4 subnetting and Variable Length Subnet Masking \(VLSM\) for NET101 practical exams and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 574.5 Td (Cisco Packet Tracer labs.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 552 Td (2. Essential Subnetting Formulas) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 546 m 564 546 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 531 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 531 Td (Usable Hosts per Subnet = 2^\(32 - prefix\) - 2 \(subtract 1 for Network ID and 1) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 516.5 Td (for Broadcast Address\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 500 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 500 Td (Magic Number \(Block Size\) = 256 - interesting octet of the subnet mask.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 483.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 483.5 Td (Common Prefixes: /24 = 255.255.255.0 \(254 hosts\), /25 = .128 \(126\), /26 = .192) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 469 Td (\(62\), /27 = .224 \(30\), /28 = .240 \(14\), /30 = .252 \(2\).) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 446.5 Td (3. VLSM Allocation Rule \(Zero Overlap\)) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 440.5 m 564 440.5 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 425.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 425.5 Td (Step 1: Sort all department/LAN host requirements from LARGEST to SMALLEST.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 409 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 409 Td (Step 2: Pick the smallest subnet block that fits \(hosts + 2\).) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 392.5 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 392.5 Td (Step 3: Assign Network ID, First Usable, Last Usable, and Broadcast, then start) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 378 Td (the next subnet at Broadcast + 1.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 355.5 Td (4. Worked Example / Practical Reference) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 349.5 m 564 349.5 l S
+0.118 0.161 0.231 rg
+48 314.5 516 20 re f
+0.90 0.96 0.98 rg
+BT /F2 9 Tf 58 321.5 Td (Worked VLSM Example: Base Network 192.168.10.0/24) Tj ET
+0.955 0.968 0.980 rg
+48 198.5 516 116 re f
+0.82 0.87 0.91 RG 0.6 w
+48 198.5 516 136 re S
+0.09 0.14 0.22 rg
+BT /F3 8.8 Tf 58 300.5 Td (Requirements: BSIT Lab \(50 hosts\), Faculty \(25 hosts\), Router Link \(2 hosts\)) Tj ET
+BT /F3 8.8 Tf 58 287.5 Td () Tj ET
+BT /F3 8.8 Tf 58 274.5 Td (1. BSIT Lab \(50 hosts -> needs /26, block size 64, 62 usable\):) Tj ET
+BT /F3 8.8 Tf 58 261.5 Td (   Network: 192.168.10.0/26  | Usable: .1 - .62  | Broadcast: .63) Tj ET
+BT /F3 8.8 Tf 58 248.5 Td (2. Faculty \(25 hosts -> needs /27, block size 32, 30 usable\):) Tj ET
+BT /F3 8.8 Tf 58 235.5 Td (   Network: 192.168.10.64/27 | Usable: .65 - .94 | Broadcast: .95) Tj ET
+BT /F3 8.8 Tf 58 222.5 Td (3. Router Link \(2 hosts -> needs /30, block size 4, 2 usable\):) Tj ET
+BT /F3 8.8 Tf 58 209.5 Td (   Network: 192.168.10.96/30 | Usable: .97 - .98 | Broadcast: .99) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 182.5 Td (5. Quick Self-Check Practice & Answer Key) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 176.5 m 564 176.5 l S
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 161.5 Td (Q1. How many usable host addresses are in a /26 subnet?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 147 Td (Answer: 2^\(32-26\) - 2 = 64 - 2 = 62 usable hosts.) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 128.5 Td (Q2. What is the subnet mask for /27 in dotted-decimal notation?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 114 Td (Answer: 255.255.255.224.) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 95.5 Td (Q3. Why must VLSM allocations always start with the largest host requirement?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 81 Td (Answer: To align subnet boundaries cleanly and prevent overlapping address ranges.) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5482
+%%EOF

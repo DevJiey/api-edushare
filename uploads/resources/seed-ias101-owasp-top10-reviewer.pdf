@@ -1,0 +1,130 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4022 >>
+stream
+0.059 0.169 0.357 rg
+0 686 612 106 re f
+0.961 0.620 0.043 rg
+0 682 612 4 re f
+0.490 0.827 0.988 rg
+BT /F2 9 Tf 48 764 Td (EDUSHARE  |  BESTLINK COLLEGE OF THE PHILIPPINES  -  BSIT LEARNING REPOSITORY) Tj ET
+1 1 1 rg
+BT /F2 16 Tf 48 740 Td (OWASP Top 10 Web Vulnerabilities & Defense Reviewer) Tj ET
+0.945 0.961 0.976 rg
+48 648 516 28 re f
+0.82 0.87 0.91 RG 0.6 w
+48 648 516 28 re S
+0.118 0.161 0.231 rg
+BT /F2 9.5 Tf 58 658 Td (IAS101: Information Assurance and Security 1  |  Year 3, Sem 1  |  REVIEWER) Tj ET
+0.39 0.45 0.54 rg
+BT /F1 8.5 Tf 48 632 Td (Prepared by: Prof. Maria Santos \(BSIT Faculty\)  |  Endorsed: Verified by Instructor \(Prof. Maria Santos\)) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 610 Td (1. Overview & Study Scope) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 604 m 564 604 l S
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 589 Td (Security engineering reviewer aligned with the OWASP Top 10 for IAS101 exams and secure Capstone) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 574.5 Td (development.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 552 Td (2. Critical Web Vulnerabilities & How to Prevent Them) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 546 m 564 546 l S
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 531 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 531 Td (A01 Broken Access Control: Never rely on hiding UI buttons   always enforce JWT) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 516.5 Td (+ RBAC middleware on every backend API route.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 500 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 500 Td (A02 Cryptographic Failures: Hash passwords with bcrypt, use HTTPS in production,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 485.5 Td (and keep JWT_SECRET / DATABASE_URL strictly in .env.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 469 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 469 Td (A03 Injection \(SQLi\): Use parameterized queries or an ORM \(like Prisma\)   never) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 454.5 Td (concatenate user input directly into SQL strings.) Tj ET
+0.15 0.20 0.28 rg
+0.008 0.518 0.780 rg
+BT /F2 10 Tf 52 438 Td (-) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 438 Td (File Upload Security: Enforce MIME + extension allowlists \(PDF/DOCX/ZIP\), cap) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 64 423.5 Td (file sizes \(15 MB\), and sanitize filenames to block path traversal.) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 401 Td (3. Worked Example / Practical Reference) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 395 m 564 395 l S
+0.118 0.161 0.231 rg
+48 360 516 20 re f
+0.90 0.96 0.98 rg
+BT /F2 9 Tf 58 367 Td (Vulnerable vs. Safe Database Query) Tj ET
+0.955 0.968 0.980 rg
+48 283 516 77 re f
+0.82 0.87 0.91 RG 0.6 w
+48 283 516 97 re S
+0.09 0.14 0.22 rg
+BT /F3 8.8 Tf 58 346 Td (// VULNERABLE \(SQL Injection risk\):) Tj ET
+BT /F3 8.8 Tf 58 333 Td (db.query\("SELECT * FROM users WHERE email = '" + req.body.email + "'"\);) Tj ET
+BT /F3 8.8 Tf 58 320 Td () Tj ET
+BT /F3 8.8 Tf 58 307 Td (// SAFE \(Parameterized / Prisma ORM\):) Tj ET
+BT /F3 8.8 Tf 58 294 Td (await prisma.user.findUnique\({ where: { email: req.body.email } }\);) Tj ET
+0.059 0.231 0.478 rg
+BT /F2 11.5 Tf 48 267 Td (4. Quick Self-Check Practice & Answer Key) Tj ET
+0.729 0.902 0.992 RG 0.8 w
+48 261 m 564 261 l S
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 246 Td (Q1. Why is client-side role hiding NOT sufficient for access control?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 231.5 Td (Answer: Attackers can call backend API endpoints directly using curl or Postman.) Tj ET
+0.118 0.161 0.231 rg
+BT /F2 9.8 Tf 48 213 Td (Q2. Why should uploaded filenames be sanitized and renamed?) Tj ET
+0.008 0.518 0.780 rg
+BT /F1 9.5 Tf 62 198.5 Td (Answer: To prevent path traversal \(../\), file overwrites, and executable script uploads.) Tj ET
+0.85 0.88 0.91 RG 0.5 w
+48 42 m 564 42 l S
+0.45 0.51 0.59 rg
+BT /F1 8 Tf 48 28 Td (EduShare BCP BSIT  |  UN SDG 4 Open Educational Resource  |  Free for Offline Study) Tj ET
+BT /F2 8 Tf 516 28 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000328 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4548
+%%EOF

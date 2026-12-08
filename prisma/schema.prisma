@@ -1,0 +1,143 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  student
+  instructor
+  admin
+}
+
+enum UserStatus {
+  pending
+  active
+  rejected
+}
+
+enum ResourceStatus {
+  pending
+  approved
+  rejected
+}
+
+enum ReportReason {
+  copyright
+  inaccurate
+  spam
+}
+
+enum ReportStatus {
+  open
+  resolved
+  dismissed
+}
+
+model User {
+  id              String     @id @default(uuid()) @db.Uuid
+  student_no      String     @unique @db.VarChar(20)
+  full_name       String     @db.VarChar(120)
+  email           String     @unique @db.VarChar(120)
+  password_hash   String     @db.Text
+  role            UserRole   @default(student)
+  year_level      Int?
+  proof_image_url String?    @db.Text
+  status          UserStatus @default(pending)
+  created_at      DateTime   @default(now())
+
+  uploaded_resources Resource[] @relation("UploaderResources")
+  verified_resources Resource[] @relation("VerifierResources")
+  upvotes            Upvote[]
+  reports            Report[]
+
+  @@map("users")
+}
+
+model Subject {
+  id           Int        @id @default(autoincrement())
+  course_code  String     @unique @db.VarChar(20)
+  subject_name String     @db.VarChar(150)
+  year_level   Int
+  semester     Int
+  resources    Resource[]
+
+  @@index([year_level, semester])
+  @@map("subjects")
+}
+
+model Resource {
+  id                     String         @id @default(uuid()) @db.Uuid
+  uploader_id            String         @db.Uuid
+  subject_id             Int
+  title                  String         @db.VarChar(180)
+  description            String         @db.Text
+  resource_type          String         @db.VarChar(40)
+  file_url               String         @db.Text
+  is_verified_instructor Boolean        @default(false)
+  verified_by            String?        @db.Uuid
+  status                 ResourceStatus @default(pending)
+  download_count         Int            @default(0)
+  created_at             DateTime       @default(now())
+
+  uploader      User          @relation("UploaderResources", fields: [uploader_id], references: [id], onDelete: Cascade)
+  verifier      User?         @relation("VerifierResources", fields: [verified_by], references: [id], onDelete: SetNull)
+  subject       Subject       @relation(fields: [subject_id], references: [id], onDelete: Restrict)
+  resource_tags ResourceTag[]
+  upvotes       Upvote[]
+  reports       Report[]
+
+  @@index([subject_id])
+  @@index([status])
+  @@index([title])
+  @@map("resources")
+}
+
+model Tag {
+  id            Int           @id @default(autoincrement())
+  tag_name      String        @unique @db.VarChar(60)
+  resource_tags ResourceTag[]
+
+  @@map("tags")
+}
+
+model ResourceTag {
+  resource_id String   @db.Uuid
+  tag_id      Int
+  resource    Resource @relation(fields: [resource_id], references: [id], onDelete: Cascade)
+  tag         Tag      @relation(fields: [tag_id], references: [id], onDelete: Cascade)
+
+  @@id([resource_id, tag_id])
+  @@map("resource_tags")
+}
+
+model Upvote {
+  user_id     String   @db.Uuid
+  resource_id String   @db.Uuid
+  created_at  DateTime @default(now())
+
+  user     User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  resource Resource @relation(fields: [resource_id], references: [id], onDelete: Cascade)
+
+  @@id([user_id, resource_id])
+  @@map("upvotes")
+}
+
+model Report {
+  id          String       @id @default(uuid()) @db.Uuid
+  resource_id String       @db.Uuid
+  reporter_id String       @db.Uuid
+  reason      ReportReason
+  details     String       @db.Text
+  status      ReportStatus @default(open)
+  created_at  DateTime     @default(now())
+
+  resource Resource @relation(fields: [resource_id], references: [id], onDelete: Cascade)
+  reporter User     @relation(fields: [reporter_id], references: [id], onDelete: Cascade)
+
+  @@index([status])
+  @@map("reports")
+}
